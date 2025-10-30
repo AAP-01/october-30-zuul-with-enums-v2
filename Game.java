@@ -106,6 +106,7 @@ public class Game
             case HELP    -> printHelp();
             case GO      -> goRoom(command);
             case QUIT    -> wantToQuit = quit(command);
+            case LOOK    -> lookAround();
         }
         return wantToQuit;
     }
@@ -152,6 +153,11 @@ public class Game
         }
     }
 
+    private void lookAround()
+    {
+        //Insert code that prints a description of the room the user is currently in
+    }
+    
     /** 
      * "Quit" was entered. Check the rest of the command to see
      * whether we really quit the game.
